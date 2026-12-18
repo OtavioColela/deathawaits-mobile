@@ -49,7 +49,7 @@ public final class DeathAwaits {
     private static final String PREF_VERSAO = "deathawaits_modpack_versao";
     private static final String PREF_CONTROLES = "deathawaits_controles_versao";
     /** Aumente quando mudar o assets/deathawaits.json para os jogadores receberem o layout novo. */
-    private static final int CONTROLES_VERSAO = 1;
+    private static final int CONTROLES_VERSAO = 2;
     public static final String ARQUIVO_CONTROLES = "deathawaits.json";
 
     /** Arquivos do modpack do PC que nao vao para o celular. */
